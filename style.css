@@ -1,0 +1,93 @@
+body {
+    background-color: #558687;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;   /* Add this */
+    min-height: 100vh;        /* height ki jagah ye better hai */
+}
+
+.container{
+    height: 70vh;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0 ,0.1);
+    font-size: 8vvim;
+    color: red;
+    font-size: 50px;
+  background-color: white;}
+
+#reset{
+    padding: 1rem;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 1rem;
+    border: none;
+}
+#newgame{
+    padding: 1rem;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 1rem;
+    border: none;
+
+}
+#msg{
+    color: whitesmoke;
+    font-size: 8vmin;
+}
+.msg-container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+
+    background-color: #558687;
+}
+
+.tie{
+        position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+  
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+
+    background-color: #558687;
+    color: whitesmoke;
+    font-size: 8vmin;
+
+}
+.hide{
+    display: none;
+}
+
